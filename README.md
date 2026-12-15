@@ -5,7 +5,7 @@
 ### *Ephemeral Software That Appears for One Decision, Reveals What You Actually Value, and Disappears Into a 1-Page Verdict Receipt*
 
 [![Open Standard](https://img.shields.io/badge/Schema-.microapp%20v1.0-22d3ee?style=for-the-badge)](./SPECIFICATION.md)
-[![Zero Accounts](https://img.shields.io/badge/Auth-Zero%20Login%20%2F%20Local--First-34d399?style=for-the-badge)](#-why-traditional-apps-and-chatbots-fail)
+[![Zero Accounts](https://img.shields.io/badge/Auth-Zero%20Login%20%2F%20Local--First-34d399?style=for-the-badge)](#-the-psychology-behind-ephemeral-software)
 [![Built For Humans](https://img.shields.io/badge/Psychology-Anti--Paralysis%20UX-f59e0b?style=for-the-badge)](./PHILOSOPHY.md)
 
 **Stop learning 50-button apps for 10-minute decisions. Stop reading walls of chatbot pros-and-cons.**  
