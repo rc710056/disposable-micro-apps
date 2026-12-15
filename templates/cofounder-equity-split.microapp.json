@@ -1,0 +1,50 @@
+{
+  "$schema": "https://disposablemicroapps.org/schemas/microapp-v1.json",
+  "version": "1.0.0",
+  "id": "cofounder-equity-split",
+  "emoji": "🤝",
+  "title": "Cofounder & Partnership Split",
+  "category": "Startups & Agreements",
+  "lifespan_minutes": 10,
+  "question": "Does this split still feel fair in Year 3 when the honeymoon fades and real pressure hits?",
+  "criteria": [
+    { "id": "fulltime", "label": "Day-1 Full-Time Commitment & Risk", "weight": 9, "hint": "Who quit their paycheck first?" },
+    { "id": "execution", "label": "Irreplaceable Building / Selling Weight", "weight": 9, "hint": "Code + revenue distribution over pure 'idea' credit" },
+    { "id": "conflict", "label": "Disagreement & Ego Resilience", "weight": 8, "hint": "How do you argue when revenue is $0?" },
+    { "id": "runway", "label": "Cash & Network Contribution", "weight": 5, "hint": "Initial capital vs. 4 years of sweat" }
+  ],
+  "options": [
+    {
+      "id": "opt_1",
+      "name": "50/50 Flat Split (No Cliff)",
+      "gut_pick": false,
+      "dealbreaker_triggered": true,
+      "dealbreaker_note": "No 4-year vesting + 1-year cliff = dead-equity suicide if a cofounder quits in month 4.",
+      "scores": { "fulltime": 5, "execution": 5, "conflict": 3, "runway": 5 },
+      "red_flags": ["50/50 deadlocks tie votes", "Zero protection if one person checks out"]
+    },
+    {
+      "id": "opt_2",
+      "name": "51/49 + 4-Yr Vesting & 1-Yr Cliff",
+      "gut_pick": true,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "fulltime": 9, "execution": 9, "conflict": 8, "runway": 7 },
+      "red_flags": ["Requires an honest 30-minute tie-breaker conversation today"]
+    },
+    {
+      "id": "opt_3",
+      "name": "Dynamic Milestone Split (Slicing Pie)",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "fulltime": 8, "execution": 9, "conflict": 7, "runway": 8 },
+      "red_flags": ["Needs disciplined monthly tracking of hours & cash"]
+    }
+  ],
+  "regret_check": {
+    "ten_days": "Having the hard vesting conversation feels awkward for 30 minutes tonight.",
+    "ten_months": "If one founder leaves at month 7, a 1-year cliff literally saves the company from dying.",
+    "ten_years": "Clean early agreements preserve friendships even if the business pivots or ends."
+  }
+}

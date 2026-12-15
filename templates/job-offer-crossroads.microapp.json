@@ -1,0 +1,41 @@
+{
+  "$schema": "https://disposablemicroapps.org/schemas/microapp-v1.json",
+  "version": "1.0.0",
+  "id": "job-offer-crossroads",
+  "emoji": "💼",
+  "title": "Job Offer vs. Stay Crossroads",
+  "category": "Career & Income",
+  "lifespan_minutes": 9,
+  "question": "Is this new offer genuinely leveling up my trajectory—or paying me slightly more to inherit someone else's chaos?",
+  "criteria": [
+    { "id": "cash", "label": "Guaranteed Cash & Net Savings", "weight": 8, "hint": "Base pay minus commute, taxes, and lost perks" },
+    { "id": "manager", "label": "Direct Manager Quality & Trust", "weight": 9, "hint": "People quit managers, not companies" },
+    { "id": "leverage", "label": "2-Year Skill & Reputation Leverage", "weight": 8, "hint": "Will this make you 2x harder to replace in 2028?" },
+    { "id": "energy", "label": "Sustainable Weekly Energy", "weight": 7, "hint": "True hours + weekend Slack expectation" }
+  ],
+  "options": [
+    {
+      "id": "opt_1",
+      "name": "Take Startup Offer (+18% Pay)",
+      "gut_pick": true,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "cash": 8, "manager": 7, "leverage": 9, "energy": 5 },
+      "red_flags": ["Role has turned over twice in 14 months", "Equity vesting has 1-year cliff"]
+    },
+    {
+      "id": "opt_2",
+      "name": "Stay & Negotiate Scope/Raise",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "cash": 6, "manager": 8, "leverage": 6, "energy": 9 },
+      "red_flags": ["Ceiling on promotion until VP leaves", "Comfort turning into stagnation"]
+    }
+  ],
+  "regret_check": {
+    "ten_days": "Saying no to a 18% raise feels scary today; starting from scratch at a messy startup feels chaotic next Monday.",
+    "ten_months": "By month 10, high-growth skills or toxic burnout becomes unmistakable.",
+    "ten_years": "You rarely regret taking a deliberate leap toward steeper learning—you mostly regret staying purely out of fear."
+  }
+}

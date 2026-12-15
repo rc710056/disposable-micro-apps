@@ -1,0 +1,41 @@
+{
+  "$schema": "https://disposablemicroapps.org/schemas/microapp-v1.json",
+  "version": "1.0.0",
+  "id": "build-vs-buy",
+  "emoji": "⚙️",
+  "title": "Build Custom vs. Buy Off-the-Shelf",
+  "category": "Operations & Strategy",
+  "lifespan_minutes": 8,
+  "question": "Is building this ourselves a true competitive moat—or expensive ego engineering?",
+  "criteria": [
+    { "id": "moat", "label": "Direct Customer Differentiation", "weight": 9, "hint": "Do customers actually pay MORE because we own this?" },
+    { "id": "speed", "label": "Time-to-Live This Month", "weight": 8, "hint": "Opportunity cost of delaying launch by 8 weeks" },
+    { "id": "upkeep", "label": "2-Year Maintenance & Bug Burden", "weight": 7, "hint": "Who fixes it at 2 AM when an API breaks?" },
+    { "id": "lockin", "label": "Freedom from Vendor Lock-In", "weight": 6, "hint": "Can we export our data cleanly later?" }
+  ],
+  "options": [
+    {
+      "id": "opt_1",
+      "name": "Buy Existing Tool + Customize Edges",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "moat": 6, "speed": 10, "upkeep": 9, "lockin": 5 },
+      "red_flags": ["Monthly fee scales with seats", "20% workflow compromise"]
+    },
+    {
+      "id": "opt_2",
+      "name": "Build Lean Internal Micro-App",
+      "gut_pick": true,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "moat": 8, "speed": 7, "upkeep": 6, "lockin": 10 },
+      "red_flags": ["Scope creep temptation", "Needs clear boundaries"]
+    }
+  ],
+  "regret_check": {
+    "ten_days": "Buying gets customers served this week; building feels exciting in a sprint.",
+    "ten_months": "Over-engineered internal tools become silent anchors if they aren't core value.",
+    "ten_years": "Winners own their core differentiator and rent everything generic."
+  }
+}

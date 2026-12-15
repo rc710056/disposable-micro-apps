@@ -1,0 +1,50 @@
+{
+  "$schema": "https://disposablemicroapps.org/schemas/microapp-v1.json",
+  "version": "1.0.0",
+  "id": "major-purchase-regret-test",
+  "emoji": "💳",
+  "title": "Major Purchase Regret Test",
+  "category": "Personal Finance",
+  "lifespan_minutes": 5,
+  "question": "Am I buying genuine daily utility—or paying to impress strangers and cure boredom for 48 hours?",
+  "criteria": [
+    { "id": "daily_use", "label": "True Weekly Usage After Day 30", "weight": 9, "hint": "Ignore fantasy future-you; look at last month's habits" },
+    { "id": "sleep_buffer", "label": "Emergency Buffer Remains Intact", "weight": 9, "hint": "Does this touch my 6-month safety cushion?" },
+    { "id": "maintenance", "label": "Hidden Ongoing Cost / Friction", "weight": 7, "hint": "Insurance, storage, subscriptions, upkeep" },
+    { "id": "joy", "label": "Real Stress Reduction or Joy", "weight": 6, "hint": "Will this actually make Tuesday mornings better?" }
+  ],
+  "options": [
+    {
+      "id": "opt_1",
+      "name": "Buy Flagship New Today",
+      "gut_pick": true,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "daily_use": 7, "sleep_buffer": 4, "maintenance": 5, "joy": 9 },
+      "red_flags": ["Dopamine spike fades within 14 days", "Immediate 25% resale depreciation"]
+    },
+    {
+      "id": "opt_2",
+      "name": "Wait 72 Hours + Buy Refurbished / Mid-Tier",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "daily_use": 8, "sleep_buffer": 9, "maintenance": 8, "joy": 7 },
+      "red_flags": ["Requires resisting launch hype tonight"]
+    },
+    {
+      "id": "opt_3",
+      "name": "Rent / Borrow Once First, Then Decide",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "daily_use": 9, "sleep_buffer": 10, "maintenance": 9, "joy": 7 },
+      "red_flags": ["Slightly inconvenient upfront"]
+    }
+  ],
+  "regret_check": {
+    "ten_days": "Delayed gratification stings for 72 hours—then usually vanishes completely.",
+    "ten_months": "You either use it 4x/week joyfully, or it gathers dust reminding you of wasted cash.",
+    "ten_years": "Unnecessary monthly payments quietly steal freedom far longer than shiny objects bring joy."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://disposablemicroapps.org/schemas/microapp-v1.json",
+  "version": "1.0.0",
+  "id": "apartment-showdown",
+  "emoji": "🏠",
+  "title": "Apartment Hunt Showdown",
+  "category": "Housing & Daily Life",
+  "lifespan_minutes": 7,
+  "question": "Which apartment actually protects my money, sleep, and daily sanity—not just my Instagram tour impression?",
+  "criteria": [
+    { "id": "cost", "label": "All-In Monthly Comfort (Rent + Utilities)", "weight": 9, "hint": "Include transit, parking, laundry, and heating spikes" },
+    { "id": "sleep", "label": "Quietness & Sleep Quality", "weight": 8, "hint": "Street noise, thin walls, elevator hum" },
+    { "id": "commute", "label": "Daily Commute & Errand Friction", "weight": 7, "hint": "Rainy-day walk + grocery convenience" },
+    { "id": "light", "label": "Natural Light & Mood Lift", "weight": 6, "hint": "Where you spend 70% of dark winter mornings" }
+  ],
+  "options": [
+    {
+      "id": "opt_1",
+      "name": "Loft A — Trendy Downtown",
+      "gut_pick": true,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "cost": 4, "sleep": 5, "commute": 9, "light": 9 },
+      "red_flags": ["Bar noise Fri/Sat until 2 AM", "Rent eats 42% of take-home pay"]
+    },
+    {
+      "id": "opt_2",
+      "name": "Garden B — Quiet Residential",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "cost": 9, "sleep": 9, "commute": 6, "light": 6 },
+      "red_flags": ["18-min walk to train in winter", "Older kitchen appliances"]
+    },
+    {
+      "id": "opt_3",
+      "name": "High-Rise C — Amenity Tower",
+      "gut_pick": false,
+      "dealbreaker_triggered": false,
+      "dealbreaker_note": "",
+      "scores": { "cost": 5, "sleep": 8, "commute": 8, "light": 8 },
+      "red_flags": ["$180/mo hidden amenity + trash fees", "Renewal hike risk in Year 2"]
+    }
+  ],
+  "regret_check": {
+    "ten_days": "Excitement over shiny finishes wears off by day 10; rent stress and loud sleep start hurting immediately.",
+    "ten_months": "Saving $550/mo compounds into $5,500 freedom buffer—or a 35-min commute starts draining willpower.",
+    "ten_years": "Neither apartment matters in 10 years, EXCEPT whether its cost kept you trapped or gave you runway."
+  }
+}
